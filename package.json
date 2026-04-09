@@ -43,5 +43,7 @@
     "src",
     "index.mjs",
     "index.js"
-  ]
+  ],
+  "packageManager": "pnpm@10.33.0",
+  "repository": "https://github.com/beyonk/svelte-googlemaps.git"
 }
