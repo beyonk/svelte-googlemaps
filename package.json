@@ -44,16 +44,16 @@
     "index.mjs",
     "index.js"
   ],
-  "packageManager": "pnpm@11.0.0",
+  "packageManager": "pnpm@11.10.0",
   "repository": "https://github.com/beyonk/svelte-googlemaps.git",
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "24.14.1",
+      "version": ">=26.x",
       "onFail": "error"
     }
   },
   "engines": {
-    "node": "24.14.1"
+    "node": ">=22.x"
   }
 }
