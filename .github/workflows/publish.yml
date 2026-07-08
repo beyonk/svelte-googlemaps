@@ -2,10 +2,24 @@ name: publish
 
 on:
   push:
+    branches:
+      - master
     tags:
       - 'v*'
 
 jobs:
+  install:
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        uses: actions/checkout@v5
+
+      - name: set up node and pnpm
+        run: |
+          corepack enable
+          pnpm i
+
   publish-npm:
     if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
