@@ -49,7 +49,7 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": ">=26.x",
+      "version": ">=22.x",
       "onFail": "error"
     }
   },
